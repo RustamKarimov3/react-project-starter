@@ -1,0 +1,14 @@
+.scrollLink {
+    all: unset;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.scrollLink:active {
+    color: grey;
+    opacity: 0.5;
+}
+
+.scrollLink:focus {
+    color: grey;
+}

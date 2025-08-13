@@ -33,7 +33,15 @@ module.exports = {
     "import/order": [
       "warn",
       {
-        groups: ["builtin", "external", "internal", "unknown", "parent", "sibling", "index"],
+        groups: [
+          "builtin",
+          "external",
+          "internal",
+          "unknown",
+          "parent",
+          "sibling",
+          "index",
+        ],
         pathGroupsExcludedImportTypes: ["builtin"],
         "newlines-between": "always",
         alphabetize: {

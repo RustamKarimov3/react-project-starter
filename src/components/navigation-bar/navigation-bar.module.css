@@ -1,0 +1,6 @@
+.navigationBar {
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}

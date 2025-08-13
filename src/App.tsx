@@ -1,5 +1,9 @@
+import { Main } from "./pages/Main";
+
+import "normalize.css";
+
 function App() {
-  return "Hello Rustam world!";
+  return <Main />;
 }
 
 export default App;
